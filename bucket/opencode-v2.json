@@ -1,5 +1,5 @@
 {
-    "version": "2.4.2",
+    "version": "2.4.3",
     "description": "The open source AI coding agent, available as a terminal-based interface, desktop app, or web app",
     "homepage": "https://opencode.ai",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://opencode.ai/files/bin/2.4.2/opencode-windows-x64.zip",
-            "hash": "a8ab3034ca5b3ec8476e9ee73b1dc334b6d8e93edaaf224b3d2a5205e2cbfb99"
+            "url": "https://opencode.ai/files/bin/2.4.3/opencode-windows-x64.zip",
+            "hash": "4b78df40b66b70bb1f7c02690294d4a0467c38f4563b2f35309b402bc77ad92d"
         },
         "arm64": {
-            "url": "https://opencode.ai/files/bin/2.4.2/opencode-windows-arm64.zip",
-            "hash": "0081574c145d60fc6b0079db558ca1b071394b8ccc4549424dec0acb66706942"
+            "url": "https://opencode.ai/files/bin/2.4.3/opencode-windows-arm64.zip",
+            "hash": "60318d6b6eaf8d5d11d76553452fe0fa516b4c1068843344ab13550b4afb7651"
         }
     },
     "bin": "opencode.exe",
