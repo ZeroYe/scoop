@@ -1,5 +1,5 @@
 {
-    "version": "1.8.9",
+    "version": "1.9.0",
     "description": "Third-party desktop client for Bilibili with video playback, danmaku and SponsorBlock",
     "homepage": "https://github.com/ABING1111/BiliDesk",
     "license": "GPL-3.0",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ABING1111/BiliDesk/releases/download/v1.8.9/BiliDesk-1.8.9-portable.zip",
-            "hash": "7497294826a30bc187d364eff0ea7c130ec5d7ef4a8b79a084427eedb01416ef"
+            "url": "https://github.com/ABING1111/BiliDesk/releases/download/v1.9.0/BiliDesk-1.9.0-portable.zip",
+            "hash": "feff8850deeed27bdb1000454817fb6911de0591a3dec84321f10d317cdde907"
         }
     },
     "bin": "BiliDesk.exe",
