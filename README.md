@@ -37,6 +37,7 @@
 | 22 | [bilidesk](https://github.com/ABING1111/BiliDesk) | 哔哩哔哩第三方桌面客户端（视频 / 弹幕 / SponsorBlock） | 🎬 影音播放 | 1.9.0 |
 | 23 | [monocode](https://github.com/hardbeat920/monocode) | AI 编码 agent 桌面客户端 | 🤖 AI 工具 | 0.16.0 |
 | 24 | [piko](https://github.com/NihilDigit/piko) | PikPak 网盘第三方客户端（视频播放 / 下载 / 链接解析） | 🎬 影音播放 | 1.6.0 |
+| 25 | [oi](https://github.com/egoist/oi) | 编码 agent CLI（Zig 单文件） | 🤖 AI 工具 | 0.1.12 |
 
 ## 🚀 快速开始
 
