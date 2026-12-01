@@ -1,16 +1,16 @@
 {
-    "version": "0.1.14",
+    "version": "0.1.16",
     "description": "oi coding agent",
     "homepage": "https://github.com/egoist/oi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/egoist/oi/releases/download/v0.1.14/oi-windows-x64.exe#/oi.exe",
-            "hash": "7b5551c56be133fc37725b4a41753769f1c8c0dbce4be11bc5be0242fcc66268"
+            "url": "https://github.com/egoist/oi/releases/download/v0.1.16/oi-windows-x64.exe#/oi.exe",
+            "hash": "d5931abd37b7551b066f6ed4c1d5aff2b8f03026f300517e55bd9f51cbff6f77"
         },
         "arm64": {
-            "url": "https://github.com/egoist/oi/releases/download/v0.1.14/oi-windows-arm64.exe#/oi.exe",
-            "hash": "cf5bc50be9c5672b5f8dafed24170d3cdeb857dd4d2164542a736b64afc3cb47"
+            "url": "https://github.com/egoist/oi/releases/download/v0.1.16/oi-windows-arm64.exe#/oi.exe",
+            "hash": "0509e666ae1e6ffce81666d9accc38a1cbe5b57fa373d917f868165aede03c29"
         }
     },
     "bin": "oi.exe",
