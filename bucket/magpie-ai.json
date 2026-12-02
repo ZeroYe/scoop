@@ -1,17 +1,17 @@
 {
-    "version": "0.1.5321",
+    "version": "0.1.5434",
     "description": "Every agent's model in one place - pick the model each coding agent uses, from the tray",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
     "notes": "The build is unsigned; Windows SmartScreen may prompt before the first run.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5321/magpie-windows-amd64.exe",
-            "hash": "6e47a54ecf6276ebbfca4f6e37caa461e808a70ef846626d5762d41cbf5e554d"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5434/magpie-windows-amd64.exe",
+            "hash": "d46f82abc693c42ad7d5292a2606bd7a2ab1cea4f0a4b00711cf22a13a9c22dc"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5321/magpie-windows-arm64.exe",
-            "hash": "1bc868a3d11692ecfbdc71d7197c758064939b5955155324b08682a9d6633cc8"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5434/magpie-windows-arm64.exe",
+            "hash": "4375cd40d4f632ebbc9ab038b27de6b0a10fd08fb2e68bdbcd4973361243eb39"
         }
     },
     "pre_install": "(Get-ChildItem \"$dir\\magpie-windows-*.exe\")[0] | Rename-Item -NewName 'magpie.exe'",
