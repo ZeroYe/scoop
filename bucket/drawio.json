@@ -1,12 +1,12 @@
 {
-    "version": "32.8.0",
+    "version": "32.8.8",
     "description": "Diagram drawing application (draw.io desktop)",
     "homepage": "https://www.diagrams.net",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows.zip",
-            "hash": "7cf5cf177099a4e523942cfdfb1192c51c2ab41ca3ca6007f8997255c5c68f8d"
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows.zip",
+            "hash": "9d0f118cca66b84693951fb59b345bab004f11668eceb80d3e8b839090178329"
         }
     },
     "bin": [
