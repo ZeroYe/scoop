@@ -15,7 +15,7 @@
 |---|------|------|------|------|
 | 1 | [context-menu-mgr-plus](https://github.com/PLFJY/ContextMenuMgr) | Windows 右键菜单管理 | 🛠 系统工具 | 1.8.1 |
 | 2 | [usbtree](https://github.com/gnomeria/usbtree) | USB 设备拓扑可视化 | 🛠 系统工具 | 0.1.4 |
-| 3 | [rssh](https://github.com/shihuili1218/rssh) | 跨平台 SSH 连接管理器 | 🌐 网络工具 | 1.0.14 |
+| 3 | [rssh](https://github.com/shihuili1218/rssh) | 跨平台 SSH 连接管理器 | 🌐 网络工具 | 1.0.15 |
 | 4 | [linkcode](https://github.com/arcboxlabs/linkcode) | AI 编程代理统一工作台 | 🤖 AI 工具 | 0.30.0 |
 | 5 | [deepseek-reasonix](https://github.com/esengine/DeepSeek-Reasonix) | AI 代码编辑器 | 🤖 AI 工具 | 1.39.7 |
 | 6 | [open-design](https://github.com/nexu-io/open-design) | 设计和原型工具 | 🎨 开发工具 | 0.24.0 |
