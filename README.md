@@ -26,11 +26,11 @@
 | 11 | [drawio](https://github.com/jgraph/drawio-desktop) | 图表绘制工具（diagrams.net） | 🎨 开发工具 | 33.0.6 |
 | 12 | [dnsglobe](https://github.com/514-labs/dnsglobe) | DNS 全球传播检测 TUI | 🌐 网络工具 | 0.5.1 |
 | 13 | [dlss5-swapper](https://github.com/rakanki911/DLSS5-Swapper) | DLSS 5 游戏替换管理器 | 🎮 游戏工具 | 2.2.9 |
-| 14 | [wake](https://github.com/iAmCorey/Wake) | AI agent 会话统一管理（浏览/搜索/恢复） | 🤖 AI 工具 | 0.11.2 |
+| 14 | [wake](https://github.com/iAmCorey/Wake) | AI agent 会话统一管理（浏览/搜索/恢复） | 🤖 AI 工具 | 0.11.3 |
 | 15 | [tty7](https://github.com/l0ng-ai/tty7) | Rust 终端工作台（持久会话 / SSH / Agent） | 🖥 终端工具 | 26.10.0 |
 | 16 | [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 基于 Electron 的音乐播放器 | 🎵 音乐播放 | 2.12.7 |
-| 17 | [magpie-ai](https://github.com/yetone/magpie) | 多 agent 模型统一管理（托盘 / CLI，命令 `magpie`） | 🤖 AI 工具 | 0.1.7166 |
-| 18 | [opencodex](https://github.com/lidge-jun/opencodex) | 通用 LLM 供应商代理（供 Codex / Claude Code 使用，命令 `ocx`） | 🤖 AI 工具 | 2.100.34 |
+| 17 | [magpie-ai](https://github.com/yetone/magpie) | 多 agent 模型统一管理（托盘 / CLI，命令 `magpie`） | 🤖 AI 工具 | 0.1.7217 |
+| 18 | [opencodex](https://github.com/lidge-jun/opencodex) | 通用 LLM 供应商代理（供 Codex / Claude Code 使用，命令 `ocx`） | 🤖 AI 工具 | 2.100.35 |
 | 19 | [tailspin](https://github.com/bensadeh/tailspin) | 日志文件高亮工具 | 🔧 开发工具 | 7.0.0 |
 | 20 | [zeron](https://github.com/zeronsh/zeron) | AI 编码代理控制平面（桌面 + CLI） | 🤖 AI 工具 | 0.3.39 |
 | 21 | [herdr](https://github.com/herdrdev/herdr) | 编码 agent 运行时（多 pane 终端工作台） | 🖥 终端工具 | 0.9.5 |
